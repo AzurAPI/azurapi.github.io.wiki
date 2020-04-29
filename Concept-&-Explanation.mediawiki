@@ -1,0 +1,11 @@
+<h2>How do we came about becoming AzurAPI?</h2>
+Our Organisation is made up of amateurs and pro-programmers like you, wanting a free api that can be accessible by the public by whatever means possible. So when XhacKX#0001 saw a potential in this field, he brought along a few friends who uses a similar api that has just been recently monetised by the owner to come up with a new solution that all Azur lane bot developer haven't thought of, Local Library Database in your bot
+
+With that being said, we strive to bring a free '''Open Source''' API to the community with consistent communication with the wiki on issues regarding the free flow of data
+
+<h2>Our System</h2>
+It is simple, you call, the library will deliver. But, on the backend, we removed the need to request for data from the wiki, nor connecting it to a server to fetch any data. This saves cost and makes us more in-line with the Azur Lane wiki tolerance on bot scraping request
+
+<h2>Supporting Channels</h2>
+Our Support Server is available here and we are ready to respond to your request whenever we are there<br>
+Discord Link: [https://discord.gg/aAEdys8]
